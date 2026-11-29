@@ -1,5 +1,3 @@
---[[ Give Money ]]--
-
 local give = nil
 
 for _, obj in ipairs(getgc()) do
@@ -15,8 +13,6 @@ end
 if give then
     give(1000000000000000000000)
 end
-
---[[ Update All Stats ]]--
 
 local UpdateStat = game:GetService("ReplicatedStorage"):WaitForChild("Functions"):WaitForChild("UpdateStat")
 
@@ -34,10 +30,6 @@ for i = 1, 10 do
         pcall(function() UpdateStat:InvokeServer("dislocationslevel", 100) end)
     end)()
 end
-
-game:GetService("TeleportService"):Teleport(game.PlaceId, game:GetService("Players").LocalPlayer)
-
---[[ Buy All Maps ]]--
 
 local remote = game:GetService("ReplicatedStorage").Functions.UpdateStat
 
