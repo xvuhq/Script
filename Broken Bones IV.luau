@@ -1,6 +1,4 @@
--- Made by discord.gg/warehub
-
--- Give Money
+--[[ Give Money ]]--
 
 local give = nil
 
@@ -15,10 +13,10 @@ for _, obj in ipairs(getgc()) do
 end
 
 if give then
-    give(100000000000000)
+    give(1000000000000000000000)
 end
 
--- Update All Stats
+--[[ Update All Stats ]]--
 
 local UpdateStat = game:GetService("ReplicatedStorage"):WaitForChild("Functions"):WaitForChild("UpdateStat")
 
@@ -39,7 +37,7 @@ end
 
 game:GetService("TeleportService"):Teleport(game.PlaceId, game:GetService("Players").LocalPlayer)
 
--- Buy All Maps
+--[[ Buy All Maps ]]--
 
 local remote = game:GetService("ReplicatedStorage").Functions.UpdateStat
 
