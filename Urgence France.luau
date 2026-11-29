@@ -1,4 +1,3 @@
--- Bypass Anticheat Urgence France - S2F
 -- Bypass made by discord.gg/warehub
 
 local library = loadstring(game:HttpGet("https://raw.githubusercontent.com/deividcomsono/Obsidian/main/Library.lua"))()
