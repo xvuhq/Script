@@ -1,18 +1,6 @@
-local give = nil
+local updateMoney = filtergc("function", {Name = "UpdateMoney"}, true)
 
-for _, obj in ipairs(getgc()) do
-    if type(obj) == "function" and islclosure(obj) then
-        local info = debug.getinfo(obj)
-        if info and info.name == "UpdateMoney" then
-            give = obj
-            break
-        end
-    end
-end
-
-if give then
-    give(1000000000000000000000)
-end
+updateMoney(999999999999999999999)
 
 local UpdateStat = game:GetService("ReplicatedStorage"):WaitForChild("Functions"):WaitForChild("UpdateStat")
 
